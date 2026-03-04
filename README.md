@@ -1,5 +1,24 @@
 # Geometry-Aware Explainability Framework for Wafer Map Defect Classification
 
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-orange)
+![GPU](https://img.shields.io/badge/GPU-Supported-brightgreen)
+![XAI](https://img.shields.io/badge/XAI-Explainable%20AI-yellow)
+![GradCAM](https://img.shields.io/badge/GradCAM-Attribution%20Maps-green)
+![VisionTransformer](https://img.shields.io/badge/Vision%20Transformer-Swin-red)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+![License](https://img.shields.io/badge/License-Academic%20Use-lightgrey)
+
+## Project Status
+
+This repository accompanies the research paper:
+
+**"Geometry-Aware Explainability Framework for Wafer Map Defect Classification"**
+
+The manuscript is currently **under journal review** (as of March 2026). Results, implementations, and technical details are subject to potential updates pending peer review feedback.
+
+---
+
 ## Overview
 
 This repository contains the implementation of a geometry-aware explainability framework that investigates the spatial reliability of Grad-CAM attribution maps for semiconductor wafer defect classification. The project proposes novel geometry-aware attribution refinement methods that leverage domain knowledge of wafer geometry and defect patterns to improve the fidelity and interpretability of deep learning model explanations.
@@ -175,6 +194,28 @@ torch.backends.cudnn.benchmark = False
 - **Gradient Clipping**: Norm = 1.0
 
 </details>
+
+---
+
+## Model Weights and Dataset Availability
+
+### Trained Model Weights
+Due to GitHub's storage limitations, trained model checkpoints (.pth files) are **not included** in this repository. However, they can be obtained as follows:
+
+- **Reproduction**: Follow the training notebooks (03_convnext_training.ipynb, 04_swin_training.ipynb) to train models from scratch with the same configuration
+- **Pre-trained Weights**: Available upon reasonable request - contact the authors directly
+- **Training Reproducibility**: All hyperparameters, random seeds, and data splits are documented for exact reproduction
+
+### Dataset Availability
+
+**WM811K Wafer Map Dataset**:
+- **Status**: Publicly available
+- **Source**: [Kaggle - WM811K Wafer Map](https://www.kaggle.com/datasets/qingyi/wm811k-wafer-map)
+- **Reference**: Wu, Ming-Ju, Jyh-Shing R. Jang, and Jui-Long Chen. "Wafer Map Failure Pattern Recognition and Similarity Ranking for Large-Scale Data Sets." *IEEE Transactions on Semiconductor Manufacturing*, vol. 28, no. 1, February 2015.
+
+**MixedWM38 Dataset**:
+- Used for cross-domain validation
+- Details available in the data preprocessing notebook
 
 ---
 
