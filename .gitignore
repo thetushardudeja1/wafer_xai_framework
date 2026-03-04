@@ -1,0 +1,18 @@
+# datasets
+data/
+
+# trained models
+models/
+
+# experiment logs/results that may be large
+results/logs/
+
+# python cache
+__pycache__/
+*.pyc
+
+# notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
